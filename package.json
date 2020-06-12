@@ -12,8 +12,5 @@
     "cross-env": "^5.2.0",
     "laravel-mix": "^5.0.1",
     "tailwindcss": "^1.0.1"
-  },
-  "devDependencies": {
-    "glob-all": "^3.2.1"
   }
 }
