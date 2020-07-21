@@ -1,6 +1,6 @@
 module.exports = {
-  prefix: '',
-  important: false,
+  prefix: 'tw-',
+  important: true,
   purge: [],
   theme: {
     extend: {},
