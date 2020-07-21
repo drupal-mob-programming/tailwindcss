@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "cross-env": "^5.2.0",
+    "glob-all": "^3.2.1",
     "laravel-mix": "^5.0.1",
     "tailwindcss": "^1.0.1"
   }
