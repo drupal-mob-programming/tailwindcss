@@ -51,6 +51,10 @@ input {
   @apply mb-4 leading-normal
 }
 
+[id$="-local-tasks"] ul {
+  @apply list-disc list-inside
+}
+
 /**
  * This injects all of Tailwind's utility classes, generated based on your
  * config file.
