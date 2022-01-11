@@ -1,8 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "dev": "npx tailwindcss --input src/tailwind.pcss --output dist/tailwind.css --watch",
-    "build": "npx tailwindcss --input src/tailwind.pcss --output dist/tailwind.css --minify"
+    "build": "./run build:css"
   },
   "dependencies": {
     "postcss": "^8.4.5",

@@ -1,0 +1,28 @@
+#!/bin/bash
+
+# Based on https://github.com/adriancooney/Taskfile and
+# https://nickjanetakis.com/blog/replacing-make-with-a-shell-script-for-running-your-projects-tasks.
+
+function build:css {
+  # Build CSS assets.
+  local args=()
+
+  if [ "$NODE_ENV" == "production" ]; then
+    args=(--minify)
+  else
+    args=(--watch)
+  fi
+
+  npx tailwindcss --input src/tailwind.pcss --output dist/tailwind.css \
+    "${args[@]}"
+}
+
+function help {
+  printf "%s <task> [args]\n\nTasks:\n" "${0}"
+
+  compgen -A function | grep -v "^_" | cat -n
+
+  printf "\nExtended help:\n  Each task has comments for general usage.\n"
+}
+
+eval "${@:-help}"
