@@ -5,11 +5,12 @@ Tailwind CSS Starter Kit Theme for Drupal 8.
 
 USAGE
 -----
-
+To use this theme,follow these steps:
 ```
-mkdir -p themes/custom
-cd themes/custom
-git clone https://git.drupalcode.org/project/tailwindcss.git
+1.Create the directory for the custom theme: `mkdir -p themes/custom`
+2.Change the directory to the custom theme: `cd themes/custom`
+3.Clone the tailwind CSS Started Kit theme: `git clone https://git.drupalcode.org/project/tailwindcss.git`
+
 ```
 
 To re-compile the CSS:
@@ -54,7 +55,7 @@ want the generated CSS to be un-purged by default so people can experiment
 with the theme and Tailwind on sites like simplytest.me, this is commented out
 by default.
 
-Un-comment the lines to enable PurgeCSS, and any classes not added within the
+To enable PurgeCSS,uncomment the lines in the `webpack.mix.js` file , and any classes not added within the
 'templates' directory will be removed from the next production build.
 
 If you add any classes programmatically, such as within a preprocess function,
