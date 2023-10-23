@@ -5,3 +5,4 @@ type: theme
 base theme: stable
 libraries:
   - tailwindcss/global-styling
+starterkit: true
