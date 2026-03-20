@@ -3,6 +3,17 @@ description: A starter kit theme for Drupal 8/9 and Tailwind CSS.
 core_version_requirement: ^8 || ^9 || ^10 ||^11
 type: theme
 base theme: stable9
+regions:
+  header: Header
+  primary_menu: Primary menu
+  secondary_menu: Secondary menu
+  breadcrumb: Breadcrumb
+  highlighted: Highlighted
+  help: Help
+  content: Content
+  sidebar_first: Sidebar first
+  sidebar_second: Sidebar second
+  footer: Footer
 libraries:
   - tailwindcss/global-styling
 starterkit: true
