@@ -11,11 +11,13 @@
  * themed in menu-local-task.html.twig.
  */
 #}
-{% if primary %}
-  <h2 class="visually-hidden">{{ 'Primary tabs'|t }}</h2>
-  <ul class="list-none ml-0">{{ primary }}</ul>
-{% endif %}
-{% if secondary %}
-  <h2 class="visually-hidden">{{ 'Secondary tabs'|t }}</h2>
-  <ul class="list-none ml-0">{{ secondary }}</ul>
-{% endif %}
+<div class="local-tasks">
+  {% if primary %}
+    <h2 class="visually-hidden">{{ 'Primary tabs'|t }}</h2>
+    <ul class="tabs primary list-none p-0 m-0 flex gap-4">{{ primary }}</ul>
+  {% endif %}
+  {% if secondary %}
+    <h2 class="visually-hidden">{{ 'Secondary tabs'|t }}</h2>
+    <ul class="tabs secondary">{{ secondary }}</ul>
+  {% endif %}
+</div>

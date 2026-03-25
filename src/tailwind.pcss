@@ -3,32 +3,64 @@
 @tailwind utilities;
 
 @layer base {
-  h1 { @apply text-4xl font-extrabold mt-8 mb-4 }
-  h2 { @apply text-3xl font-bold mt-8 mb-4 }
-  h3 { @apply text-2xl font-bold mt-6 mb-3 }
-  h4 { @apply text-xl font-bold mt-6 mb-2 }
-  h5 { @apply text-lg font-bold mt-4 mb-2 }
-  h6 { @apply text-base font-bold mt-4 mb-2 }
-  p { @apply mb-4 leading-relaxed }
-  a { @apply text-blue-600 hover:text-blue-800 underline }
-  ul { @apply list-disc list-outside mb-4 ml-6 }
-  ol { @apply list-decimal list-outside mb-4 ml-6 }
-  li { @apply mb-1 }
-  li > ul, li > ol { @apply mb-0 mt-1 }
-  blockquote { @apply border-l-4 border-gray-300 pl-4 italic text-gray-700 my-4 }
+  h1 {
+    @apply text-4xl font-extrabold mt-8 mb-4;
+  }
+  h2 {
+    @apply text-3xl font-bold mt-8 mb-4;
+  }
+  h3 {
+    @apply text-2xl font-bold mt-6 mb-3;
+  }
+  h4 {
+    @apply text-xl font-bold mt-6 mb-2;
+  }
+  h5 {
+    @apply text-lg font-bold mt-4 mb-2;
+  }
+  h6 {
+    @apply text-base font-bold mt-4 mb-2;
+  }
+  p {
+    @apply mb-4 leading-relaxed;
+  }
+  a {
+    @apply text-blue-600 hover:text-blue-800 underline;
+  }
+  ul {
+    @apply list-disc list-outside mb-4 ml-6;
+  }
+  ol {
+    @apply list-decimal list-outside mb-4 ml-6;
+  }
+  li {
+    @apply mb-1;
+  }
+  li > ul,
+  li > ol {
+    @apply mb-0 mt-1;
+  }
+  blockquote {
+    @apply border-l-4 border-gray-300 pl-4 italic text-gray-700 my-4;
+  }
 
   input {
-    @apply border border-gray-500
+    @apply border border-gray-500;
   }
 }
 
 @layer components {
   .block,
   .node {
-    @apply mb-4
+    @apply mb-4;
   }
 
-  [id$="-local-tasks"] ul {
-    @apply list-disc list-inside
+  .tabs li a {
+    @apply border rounded no-underline bg-black/10 text-black;
+    @apply block m-0 px-3 py-4;
+
+    &.is-active {
+      @apply bg-black/60 text-white;
+    }
   }
 }
