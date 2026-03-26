@@ -103,36 +103,50 @@
 </header>
 
 {% if page.highlighted or page.breadcrumb or page.help %}
-  <header class="bg-neutral-50 border-b border-neutral-100">
-    <div class="max-w-7xl mx-auto px-6 pt-12 pb-6 space-y-6">
-      {{ page.breadcrumb }}
-      {{ page.highlighted }}
-      {{ page.help }}
-    </div>
-  </header>
+  {% embed 'tailwindcss:section' with {
+    tag: 'header',
+    container: 'normal',
+    padding: 'compact',
+    background: 'tint',
+  } %}
+    {% block children %}
+      <div class="space-y-6">
+        {{ page.breadcrumb }}
+        {{ page.highlighted }}
+        {{ page.help }}
+      </div>
+    {% endblock %}
+  {% endembed %}
 {% endif %}
 
-<main role="main" class="min-h-screen prose">
-  <div class="max-w-7xl mx-auto px-6 py-6 flex gap-6">
+{% embed 'tailwindcss:section' with {
+  tag: 'main',
+  container: 'normal',
+  padding: 'compact',
+  class: 'min-h-screen',
+} %}
+  {% block children %}
+    <div class="flex gap-6">
 
-    {% if page.sidebar_first %}
-      <aside class="w-64 shrink-0" role="complementary">
-        {{ page.sidebar_first }}
-      </aside>
-    {% endif %}
+      {% if page.sidebar_first %}
+        <aside class="w-64 shrink-0" role="complementary">
+          {{ page.sidebar_first }}
+        </aside>
+      {% endif %}
 
-    <div class="min-w-0 flex-1">
-      {{ page.content }}
+      <div class="min-w-0 flex-1">
+        {{ page.content }}
+      </div>
+
+      {% if page.sidebar_second %}
+        <aside class="w-64 shrink-0" role="complementary">
+          {{ page.sidebar_second }}
+        </aside>
+      {% endif %}
+
     </div>
-
-    {% if page.sidebar_second %}
-      <aside class="w-64 shrink-0" role="complementary">
-        {{ page.sidebar_second }}
-      </aside>
-    {% endif %}
-
-  </div>
-</main>
+  {% endblock %}
+{% endembed %}
 
 {% if page.footer %}
   <footer role="contentinfo" class="py-12 bg-neutral-100">
