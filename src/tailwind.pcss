@@ -3,24 +3,72 @@
 @tailwind utilities;
 
 @layer base {
+  h1 {
+    @apply text-4xl font-extrabold mt-8 mb-4;
+  }
+  h2 {
+    @apply text-3xl font-bold mt-8 mb-4;
+  }
+  h3 {
+    @apply text-2xl font-bold mt-6 mb-3;
+  }
+  h4 {
+    @apply text-xl font-bold mt-6 mb-2;
+  }
+  h5 {
+    @apply text-lg font-bold mt-4 mb-2;
+  }
+  h6 {
+    @apply text-base font-bold mt-4 mb-2;
+  }
+  p {
+    @apply mb-4 leading-relaxed;
+  }
+  a {
+    @apply text-primary-600 hover:text-primary-500 underline;
+  }
+  ul {
+    @apply list-disc list-outside mb-4 ml-6;
+  }
+  ol {
+    @apply list-decimal list-outside mb-4 ml-6;
+  }
+  li {
+    @apply mb-1;
+  }
+  li > ul,
+  li > ol {
+    @apply mb-0 mt-1;
+  }
+  blockquote {
+    @apply border-l-4 border-neutral-300 pl-4 italic text-neutral-700 my-4;
+  }
+
   input {
-    @apply border border-gray-500
+    @apply border border-neutral-500;
   }
 }
 
 @layer components {
   .block,
   .node {
-    @apply mb-4
+    @apply mb-4;
   }
 
+<<<<<<< HEAD
   .node-content p,
   .node-content ul,
   .node-content ol {
     @apply mb-4 leading-normal
   }
+=======
+  .tabs li a {
+    @apply border rounded no-underline bg-black/10 text-black;
+    @apply block m-0 px-3 py-4;
+>>>>>>> 10d688f16a7152c831c8d53290043664bd4f3568
 
-  [id$="-local-tasks"] ul {
-    @apply list-disc list-inside
+    &.is-active {
+      @apply bg-black/60 text-white;
+    }
   }
 }
