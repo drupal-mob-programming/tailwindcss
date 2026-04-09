@@ -2,3 +2,10 @@ global-styling:
   css:
     base:
       dist/tailwind.css: {}
+
+menu-toggle:
+  js:
+    src/js/menu-toggle.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
