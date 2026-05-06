@@ -28,8 +28,8 @@
 
 {% set level_1 = [
   'p-0 m-0 list-none',
-  'hidden md:flex md:flex-row gap-3',
-  'absolute md:static z-[99] left-0 top-[100%] bg-neutral-100 md:bg-transparent w-full md:w-auto'
+  'md:flex md:flex-row gap-3',
+  'bg-neutral-100 md:bg-transparent'
 ] %}
 {% set level_1_item = 'm-0 relative group px-3 md:py-2 pb-1 md:pb-3 rounded hover:bg-gray-100' %}
 {% set level_1_link = ['hover:text-black no-underline'] %}
@@ -45,12 +45,6 @@
   'pointer-events-auto'
 ] %}
 {% set level_2_link = ['hover:text-black no-underline'] %}
-
-<button 
-  class="md:hidden p-2 menu-toggle text-[24px]"
->
-  ☰
-</button>
 
 {{ menus.menu_links(items, attributes, 0, level_1, level_1_item, level_1_link, level_2, level_2_link) }}
 
